@@ -59,3 +59,5 @@ CartPlant:
 * dodavanje novog proizvoda u već postojeću korpu uz validaciju
 * brisanje proizvoda iz korpe
 
+LogEntries
+* prikaz svih logova uz mogucnost pretrage po actor-u, datumu i imenu slucaja
